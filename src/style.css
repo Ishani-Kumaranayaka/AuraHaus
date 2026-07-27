@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", serif;
+  --font-body: "Poppins", sans-serif;
+
+  --color-rose-950: #4a0e28;
+  --color-rose-900: #6c1638;
+  --color-rose-800: #8a1a45;
+  --color-rose-700: #9f1f4f;
+  --color-rose-600: #b8285e;
+  --color-rose-500: #d6316f;
+  --color-rose-400: #e8598c;
+  --color-rose-300: #f291b0;
+  --color-rose-200: #f9c2d3;
+  --color-rose-100: #fde5ec;
+  --color-rose-50: #fef6f8;
+
+  --color-mint-200: #bfe3de;
+  --color-mint-100: #dcf1ee;
+  --color-mint-50: #f0f9f8;
+
+  --color-cream: #fffaf7;
+  --color-ink: #2b2230;
+  --color-gold: #e8ac3e;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.rail::-webkit-scrollbar {
+  height: 6px;
+}
+.rail::-webkit-scrollbar-thumb {
+  background-color: var(--color-rose-200);
+  border-radius: 999px;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fade-up 0.5s ease-out both;
+}

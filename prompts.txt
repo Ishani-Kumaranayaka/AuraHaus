@@ -1,0 +1,20 @@
+AI Usage Log — Aura Rose SPA (CS3404 Mini Project)
+AI Tool Used: Claude (Anthropic)
+
+----------------------------------------------------
+
+The aim 01: Scaffold the whole app from a Figma prototype screenshot and the assignment brief
+Actual prompt: "i want to make a website as this figma prototype . using these guidelines in the pdf. full responsive mobile view also shown in the figma protype" (with the Figma screenshot and Mini_Project_Vue_SPA_Challenge PDF attached)
+
+The aim 02: Continue the build after the initial project scaffold and component pass
+Actual prompt: "Continue"
+
+----------------------------------------------------
+NOTE TO STUDENT: this log currently reflects only the two prompts used to generate the
+initial scaffold in this session. Per the assignment's GenAI policy, you should extend
+this file yourself with every additional prompt you use from here on — e.g. when you ask
+AI to debug something, tweak a style, explain a piece of code, or add a feature. Copy the
+exact text you paste into the AI tool, not a paraphrase, and keep the "aim" + "prompt" pairs
+in the order you used them. A generic log ("write code for X") scores lower on the rubric
+than specific, purposeful prompts — the more your log shows you steering (fixing bugs,
+requesting an architecture explanation, asking for an audit), the stronger the grade.
